@@ -1,41 +1,86 @@
-# Shoplink.pro.studio
-ShopLink Pro
 
-ShopLink Pro is a modern e-commerce and shop management platform designed to help small businesses create and manage their online stores.
 
-Features
+# SHOPLINK PRO STUDIO
 
-- Customer Store
-- Product Management
-- Product Details and Reviews
-- Shopping Cart
-- Customer Profiles
-- Order Management
-- Promotional Banners
-- Store Customization
-- Sales Dashboard
-- Inventory Management
-- Admin Panel
-- Responsive Design
+### Premium Commerce & Storefront Experience
 
-Live Demo
+\<p align="center">   \<strong>BUILD · CUSTOMIZE · PUBLISH · GROW\</strong> \</p>
 
-Coming Soon.
+\<p align="center">   A modern store-building platform designed to bring your business online with a professional digital storefront. \</p>
 
-Hosting
+---
 
-This project can be hosted using GitHub Pages.
+## ✦ PRODUCT OVERVIEW
 
-1. Upload the application file as "index.html".
-2. Open Settings → Pages.
-3. Select Deploy from a branch.
-4. Select the "main" branch and "/ (root)".
-5. Save and wait for deployment.
+**ShopLink Pro Studio** is a unified workspace for creating, customizing, and managing digital shop experiences.
 
-Backend Configuration
+Designed with a modern interface, responsive layouts, and a storefront-focused workflow.
 
-Some features require Supabase configuration, including authentication and cloud database functionality.
+## ◈ STUDIO DASHBOARD
 
-License
+| Workspace              | Purpose                               |
+| ---------------------- | ------------------------------------- |
+| 🏪 Shopkeeper Studio   | Manage your digital shop              |
+| 🎨 Creative Studio     | Customize your storefront experience  |
+| 📱 Customer Preview    | Preview the customer-facing interface |
+| 🛍️ Product Management | Organize products and product details |
+| 📦 Order Management    | View and manage customer orders       |
+| ⚙️ Admin Settings      | Configure application settings        |
 
-All rights reserved.
+## ✦ CORE EXPERIENCE
+
+### 01 — Store Builder
+
+Create a personalized digital storefront with customizable content and layouts.
+
+### 02 — Creative Workspace
+
+Work with visual elements, templates, banners, text, and design controls.
+
+### 03 — Customer Experience
+
+Give customers a dedicated shop link to browse products and explore your store.
+
+### 04 — Order Workflow
+
+Keep customer orders and shop management connected through the available order workflow.
+
+### 05 — Responsive Interface
+
+A workspace designed to adapt to desktop and mobile screen sizes.
+
+---
+
+## ◈ DESIGN PHILOSOPHY
+
+- Premium, clean interface
+- Modern dashboard-inspired layout
+- Consistent spacing and typography
+- Responsive workspace design
+- Clear navigation and visual hierarchy
+- Customer-first storefront experience
+
+## ◈ TECHNOLOGY
+
+**Frontend:** HTML · CSS · JavaScript
+**Backend Integration:** Supabase
+**Authentication:** Google OAuth
+**Database:** Supabase Database
+**Storage:** Supabase Storage
+
+*Availability of individual features depends on the configured application and backend.*
+
+---
+
+## ✦ PROJECT VERSION
+
+**ShopLink Pro Studio — v9.0.3**
+
+A continuously evolving digital commerce workspace.
+
+---
+
+\<p align="center">
+&#x20; \<strong>SHOPLINK PRO STUDIO\</strong>\<br/>
+&#x20; \<sub>Your Store. Your Identity. Your Digital Experience.\</sub>
+\</p>
