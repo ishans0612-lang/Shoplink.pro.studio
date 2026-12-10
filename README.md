@@ -74,7 +74,7 @@ A workspace designed to adapt to desktop and mobile screen sizes.
 
 ## ✦ PROJECT VERSION
 
-**ShopLink Pro Studio — v9.0.3**
+**ShopLink Pro Studio — v9.0.8**
 
 A continuously evolving digital commerce workspace.
 
